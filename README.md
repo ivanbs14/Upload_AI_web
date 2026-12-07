@@ -1,71 +1,44 @@
-<h1 align="center"> UPLOAD IA WEB </h1>
+# Upload AI — Frontend
 
-<p align="center">
-Desenvolvido por Ivan Barbosa em conjunto com a Rocktseat<br>
-Veja o video do projeto<br><a href="https://www.linkedin.com/posts/ivanbarbosa2_rocketseat-rocketseat-reactjs-activity-7115362398164688896-jAYR?utm_source=share&utm_medium=member_desktop">CLICANDO AQUI!</a> <br>
-</p>
+**AI-powered video content generation | React · TypeScript · Vite**
 
-<div align="center">
-  <img alt="License" src="./capa/01.png" width="40%" display="flex" gap="5px" >
-  <img alt="License" src="./capa/02.png" width="40%" display="flex" gap="5px">
-</div>
+Projeto de estudo desenvolvido durante uma formação da Rocketseat. Interface para processamento de vídeos e geração de títulos, hashtags e resumos utilizando uma API integrada à OpenAI.
 
-<br>
+[Vídeo de demonstração](https://www.linkedin.com/posts/ivanbarbosa2_rocketseat-rocketseat-reactjs-activity-7115362398164688896-jAYR?utm_source=share&utm_medium=member_desktop) · [Backend](https://github.com/ivanbs14/Upload_AI_API)
 
-## 💻 Projeto
+![Interface do Upload AI](./capa/01.png)
+![Tela do projeto](./capa/02.png)
 
-- Desenvolvido uma page web, que recebe um video e interagindo com a API do chatgpt gera títulos, hashtags, e um resumo, do conteúdo do video.
+## Tecnologias
 
-## 🚀 Tecnologias
+React 18 · TypeScript · Vite · Tailwind CSS 3 · FFmpeg WebAssembly · Axios · AI SDK
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+## Arquitetura
 
-- Node.js
-- React / Vite
-- JavaScript
-- TypeScript
-- Tailwind3.3.3
+```text
+Vídeo → interface React / FFmpeg → API Fastify → OpenAI
+```
 
-## 🔖 Dependências
+## Execução local
 
-Para o Cliente, usamos:
-- React 12.2.*
-- tailwind3.3.3
-- Node.js v18.12.*
-- axios 1.5.*
-- ai 2.2.14
-- lucide-react 0.276.*
+```bash
+git clone https://github.com/ivanbs14/Upload_AI_web.git
+cd Upload_AI_web
+pnpm install
+pnpm dev
+```
 
+Acesse http://localhost:5173. Configure e execute também o backend para utilizar os recursos de IA.
 
-## 💻 Clone e acesse o projeto
-------------
-    `https://github.com/ivanbs14/Upload_AI_web.git`
+## Scripts
 
-    or 
+- `pnpm dev`: desenvolvimento.
+- `pnpm build`: build.
+- `pnpm lint`: análise estática.
+- `pnpm preview`: prévia do build.
 
-    `gh repo clone ivanbs14/Upload_AI_web`
+Projeto educacional de 2023; a execução pode exigir ajustes de compatibilidade com os serviços externos atuais.
 
-## 💻 Configurar e executar cliente
-------------
-Acesse a pasta do cliente:
+## Author
 
-`cd upload_ai_web/`
-
-Agora, instale e execute seu aplicativo
-
-se ja tiver o node instalado na sua máquina:
-<br/>
-
-`npm install -g pnpm`
-
-`pnpm i`
-
-`npm run dev`
-
-Verifique se o aplicativo front-end esta em execução no local: http://localhost:5173/ <br />(este endereço acima pode variar)
-
-## Qualquer dúvida, envie um e-mail para
-
-`ivanbarbosab@gmail.com`
-
----
+[Ivan Barbosa — Full Stack Software Engineer](https://github.com/ivanbs14) · [LinkedIn](https://www.linkedin.com/in/ivanbarbosa2/)
